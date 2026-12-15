@@ -31,10 +31,10 @@ export default function About() {
               Hello! My name is Devrishi. I am a bachelor student of International Business and Engineering at THWS.
             </p>
             <p>
-              As a creative design enthusiast, I'm always ready to face challenges in new environments. I am a highly motivated individual who prides myself on strong communication and effective time management skills.
+              As a content creation enthusiast, graphic desiner and photography I'm always ready to face challenges in new environments. I am a highly motivated individual who prides myself on strong communication and effective time management skills.
             </p>
             <p>
-              I share a deep, ongoing interest in illustration, creative design, brand promotion, social media content creation, logo design, and photography. I'm constantly exploring new ways to blend aesthetics with strategic business goals.
+              I share a deep, ongoing interest in marketing, creative design, brand promotion, social media content creation, logo design, and photography. I'm constantly exploring new ways to blend aesthetics with strategic business goals.
             </p>
           </div>
           
