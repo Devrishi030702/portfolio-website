@@ -16,7 +16,7 @@ const skillCategories = [
   {
     title: 'Video Production',
     icon: <Video className="w-6 h-6" />,
-    skills: ['Adobe Premiere Pro', 'Final Cut Pro']
+    skills: ['Da Vinci Resolve','Adobe Premiere Pro', 'Final Cut Pro']
   },
   {
     title: 'Quick Creation',
