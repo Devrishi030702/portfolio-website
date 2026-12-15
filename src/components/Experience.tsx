@@ -4,6 +4,13 @@ import { motion } from 'motion/react';
 const experiences = [
   {
     type: 'work',
+    title: 'Student Assistant',
+    organization: 'Faculty of Electrical, Technical University of Applied Science Würzburg-Schweinfurt',
+    date: 'Dec 2026 - on going',
+    description: 'Working with the FE, Thws for the creation of teaching and informational materials for the Medical Engineering (Medizintechnik) Module.'
+  },
+  {
+    type: 'work',
     title: 'Treasurer & Content Creation Team (Social Media & Promotions)',
     organization: 'The Music Club, Manipal University Jaipur',
     date: 'June 2022 - May 2023',
