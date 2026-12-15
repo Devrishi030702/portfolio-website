@@ -32,7 +32,7 @@ export default function Hero() {
         <div className="absolute -inset-10 bg-rose-600/20 blur-[80px] rounded-full opacity-20 pointer-events-none"></div>
         <h1 className="relative text-6xl md:text-7xl lg:text-9xl font-bold tracking-tight text-gray-900 dark:text-white leading-[1.05]">
           {/* CUSTOMIZE: Your Title */}
-          Graphic Design Enthusiast
+          Content Creation Enthusiast
           <br/>
           <span className="text-transparent bg-clip-text bg-gradient-to-r from-gray-400 via-gray-500 to-gray-600 dark:from-gray-200 dark:via-gray-400 dark:to-gray-500 font-semibold">& Creative Designs</span>
         </h1>
