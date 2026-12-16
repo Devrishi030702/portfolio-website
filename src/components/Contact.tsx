@@ -32,7 +32,7 @@ const onSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
       <div className="text-center max-w-2xl mx-auto mb-12 relative z-10">
         <h2 className="text-4xl md:text-5xl font-display font-semibold mb-4 tracking-tight text-gray-900 dark:text-white drop-shadow-sm">Let's work together</h2>
         <p className="text-gray-500 dark:text-gray-400 text-lg">
-          Drop me a message or reach out directly <br className="hidden md:block"/> — I’ll get back within a day.
+          Drop me a message or reach out directly <br className="hidden md:block"/> — I’ll get back as soon as possible.
         </p>
       </div>
       
